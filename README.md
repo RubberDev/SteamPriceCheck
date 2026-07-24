@@ -1,1 +1,1 @@
-This program needs tkinter installed
+This program needs tkinter and requests installed
